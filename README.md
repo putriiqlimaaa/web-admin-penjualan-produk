@@ -1,10 +1,10 @@
 # Web Admin Penjualan Produk
 
-Aplikasi berbasis web untuk mengelola data produk, mulai dari penambahan produk, pengelolaan stok dan harga, hingga pengubahan dan penghapusan data melalui halaman admin.
+Website untuk mengelola data produk, mulai dari penambahan produk, pengelolaan stok dan harga, hingga pengubahan dan penghapusan data melalui halaman admin.
 
 ## Deskripsi
 
-Web Admin Penjualan Produk dikembangkan untuk mempermudah proses pengelolaan data produk secara terstruktur. Aplikasi ini menyediakan fasilitas bagi admin untuk menambahkan produk dengan mengisi nama produk, jumlah stok, harga, dan gambar produk. Data produk yang telah tersimpan dapat ditampilkan, diperbarui, maupun dihapus sesuai kebutuhan.
+Web Admin Penjualan Produk dikembangkan untuk mempermudah pengelolaan data produk secara terstruktur. Admin dapat menambahkan produk dengan mengisi nama produk, jumlah stok, harga, dan gambar produk. Data produk yang tersimpan dapat ditampilkan, diperbarui, maupun dihapus sesuai kebutuhan.
 
 ## Fitur Utama
 
@@ -29,7 +29,7 @@ Web Admin Penjualan Produk dikembangkan untuk mempermudah proses pengelolaan dat
     <img src="https://github.com/putriiqlimaaa/web-admin-penjualan-produk/blob/ae131374aa2742c48b8cd3cba5253df17d358ffc/image%20(1).png?raw=true" width="48%">
 </div>
 
-## Instalasi dan Menjalankan Aplikasi
+## Instalasi dan Menjalankan Website
 
 1. Clone repository:
 
