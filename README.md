@@ -24,8 +24,10 @@ Web Admin Penjualan Produk dikembangkan untuk mempermudah proses pengelolaan dat
 - XAMPP
 
 ## Screenshots
-<img src="https://github.com/putriiqlimaaa/web-admin-penjualan-produk/blob/ae131374aa2742c48b8cd3cba5253df17d358ffc/image.png?raw=true" width="600">
-<img src="https://github.com/putriiqlimaaa/web-admin-penjualan-produk/blob/ae131374aa2742c48b8cd3cba5253df17d358ffc/image%20(1).png?raw=true" width="600">
+<div align="center">
+    <img src="https://github.com/putriiqlimaaa/web-admin-penjualan-produk/blob/ae131374aa2742c48b8cd3cba5253df17d358ffc/image.png?raw=true" width="48%">
+    <img src="https://github.com/putriiqlimaaa/web-admin-penjualan-produk/blob/ae131374aa2742c48b8cd3cba5253df17d358ffc/image%20(1).png?raw=true" width="48%">
+</div>
 
 ## Instalasi dan Menjalankan Aplikasi
 
