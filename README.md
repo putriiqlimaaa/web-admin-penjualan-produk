@@ -23,6 +23,8 @@ Web Admin Penjualan Produk dikembangkan untuk mempermudah proses pengelolaan dat
 - JavaScript
 - XAMPP
 
+## Screenshots
+
 ## Instalasi dan Menjalankan Aplikasi
 
 1. Clone repository:
